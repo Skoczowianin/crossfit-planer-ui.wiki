@@ -1,0 +1,1 @@
+- semantic code - variable names, CSS class names, JS classes, all of them should be semantically named
